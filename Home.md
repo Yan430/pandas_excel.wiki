@@ -1,7 +1,14 @@
-Welcome to the pandas_excel wiki!
+# Welcome to the pandas_excel wiki!
 
 This little snippet of code shows how you can get well formatted (including groping) Excel document from any table based data. 
 
+Original *.csv file 
+
+![](https://drive.google.com/file/d/1l2nCcx-Ew1bVr0gSYL3NMUjSQ8lRz_aw/view?usp=sharing)
+
+Excel document produced by the code 
+
+![](https://drive.google.com/file/d/1yQhqHna94XnKPAp7U2v-zVDf1N7diy4h/view?usp=sharing)
 
 
 

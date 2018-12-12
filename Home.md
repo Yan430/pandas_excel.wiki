@@ -10,7 +10,7 @@ Excel document produced by the code
 
 ![](https://drive.google.com/file/d/1yQhqHna94XnKPAp7U2v-zVDf1N7diy4h/view?usp=sharing)
 
-
+![pic](https://drive.google.com/file/d/1yQhqHna94XnKPAp7U2v-zVDf1N7diy4h/view?usp=sharing)
 
 Starting with provided *.csv file (part of Panda's Python package) - the code reads *.csv into Panda Dataframe (Banks_df), then creates second DataFrame (Grouped_ST_CT_df) that represents sorted by state groups of records (rows). 
 
